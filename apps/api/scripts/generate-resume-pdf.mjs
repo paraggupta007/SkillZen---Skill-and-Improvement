@@ -504,7 +504,7 @@ sectionHeading("EDUCATION");
           size: 9.3,
         },
         {
-          text: " — GL Bajaj Group of Institutions, Mathura  |  2023 – 2027  |  87.8%",
+          text: " — GL Bajaj Group of Institutions, Mathura  |  2023 – 2027  |  76.3% (till 6th semester)",
           size: 9.3,
         },
       ],
@@ -525,7 +525,10 @@ sectionHeading("EDUCATION");
       top2,
       [
         { text: "Class XII, CBSE", font: "Bold", color: DARK, size: 9.3 },
-        { text: " — TRM Public School, Modinagar  |  2023  |  85%", size: 9.3 },
+        {
+          text: " — TRM Public School, Modinagar  |  2023  |  87.8%",
+          size: 9.3,
+        },
       ],
       9.3,
     ),
@@ -539,7 +542,7 @@ sectionHeading("EDUCATION");
       top3,
       [
         { text: "Class X, CBSE", font: "Bold", color: DARK, size: 9.3 },
-        { text: " — TRM Public School, Modinagar  |  2021", size: 9.3 },
+        { text: " — TRM Public School, Modinagar  |  2021  |  85%", size: 9.3 },
       ],
       9.3,
     ),
